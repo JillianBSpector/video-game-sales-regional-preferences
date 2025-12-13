@@ -64,7 +64,7 @@ This project helped me better understand how exploratory data analysis can revea
 
 ## Full Report
 📘 The complete analysis, code, and detailed discussion can be found here:  
-👉 [Final Project Notebook](final_project_report.ipynb)
+👉 [Final Project Notebook](Spector_Final_Project.ipynb)
 
 ---
 
