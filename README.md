@@ -1,28 +1,33 @@
 
 # Video Game Sales: Regional Preferences Analysis
 
+
+
 **Course:** DATA 115 — Intro to Data Analytics  
 **Author:** Jillian Spector  
 
+
 ## Overview
-This project analyzes regional video game sales to understand how preferences differ across **North America, Europe, Japan, and Other regions**. Using the Kaggle “Video Game Sales” dataset, I compare **top genres**, **top platforms**, regional similarity (correlation), and **sales trends over time**.
+This project analyzes regional video game sales to understand how gaming preferences differ across North America, Europe, Japan, and other global markets. Using the Kaggle *Video Game Sales* dataset, the analysis compares top-selling genres and platforms, examines similarities between regions, and explores how sales trends have changed over time.
+
 
 ## Big Question
 **How do video game sales preferences differ across major global regions—and what patterns emerge when comparing genres and platforms across these regions?**
+
 
 ## Dataset
 Source: Kaggle — Video Game Sales (GregorUT)  
 Rows: 16,598  
 Key fields: Name, Platform, Genre, Publisher, Year, NA/EU/JP/Other sales, Global sales
 
-## Key Findings
-- **North America & Europe**: very similar preferences (Action strong in both)
-- **Japan**: notably different preferences (Role-Playing dominates)
-- **Platforms**: PS2 dominates globally; Japan shows stronger handheld performance (e.g., DS)
-- **Similarity**: NA ↔ EU correlation is much stronger than NA ↔ JP
-- **Time trend**: sales rise mid-1990s, peak around **2008–2009**, then decline
 
----
+## Key Findings
+- North America and Europe show very similar preferences, with Action games dominating both regions.
+- Japan demonstrates distinct preferences, particularly a strong emphasis on Role-Playing games.
+- The PlayStation 2 is the highest-selling platform globally, while Japan shows stronger performance for handheld platforms such as the Nintendo DS.
+- Sales in North America and Europe are strongly correlated, while Japan’s sales patterns differ noticeably.
+- Global video game sales increased steadily from the mid-1990s, peaked around 2008–2009, and had a steep decline in later years.
+
 
 ## Visual Highlights
 
@@ -31,26 +36,30 @@ Key fields: Name, Platform, Genre, Publisher, Year, NA/EU/JP/Other sales, Global
 ![Top Genres — Europe](figs/top_genres_EU_Sales.png)
 ![Top Genres — Japan](figs/top_genres_JP_Sales.png)
 
+
 ### Top Platforms by Region
 ![Top Platforms — North America](figs/top_platforms_NA_Sales.png)
 ![Top Platforms — Europe](figs/top_platforms_EU_Sales.png)
 ![Top Platforms — Japan](figs/top_platforms_JP_Sales.png)
 
+
 ### Regional Similarity
 ![Correlation Heatmap](figs/regional_correlation_heatmap.png)
 
+
 ### Sales Over Time
 ![Sales Over Time](figs/regional_sales_over_time.png)
+
 
 ## Methods Used
 - Data cleaning and validation with pandas
 - Grouping and aggregation by genre and platform
 - Visualization with matplotlib
 - Correlation analysis across regional sales
+- 
 
 ## What I Learned
 This project helped me better understand how exploratory data analysis can reveal meaningful regional differences in consumer behavior. I gained hands-on experience cleaning real-world data, validating assumptions, creating effective visualizations, and interpreting correlations. I also learned how presentation choices can influence how analytical results are communicated to different audiences.
-
 
 
 ## Full Report
