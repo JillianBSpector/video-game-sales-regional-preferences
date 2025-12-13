@@ -64,7 +64,9 @@ This project helped me better understand how exploratory data analysis can revea
 
 ## Full Report
 📘 The complete analysis, code, and detailed discussion can be found here:  
-👉 [Final Project Notebook](Spector_Final_Project.ipynb)
+👉 [View Notebook on GitHub](https://github.com/JillianBSpector/video-game-sales-regional-preferences/blob/main/Spector_Final_Project.ipynb)  
+👉 [Download Notebook](https://raw.githubusercontent.com/JillianBSpector/video-game-sales-regional-preferences/main/Spector_Final_Project.ipynb)
+
 
 ---
 
