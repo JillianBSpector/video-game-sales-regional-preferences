@@ -42,6 +42,16 @@ Key fields: Name, Platform, Genre, Publisher, Year, NA/EU/JP/Other sales, Global
 ### Sales Over Time
 ![Sales Over Time](figs/regional_sales_over_time.png)
 
+## Methods Used
+- Data cleaning and validation with pandas
+- Grouping and aggregation by genre and platform
+- Visualization with matplotlib
+- Correlation analysis across regional sales
+
+## What I Learned
+This project helped me better understand how exploratory data analysis can reveal meaningful regional differences in consumer behavior. I gained hands-on experience cleaning real-world data, validating assumptions, creating effective visualizations, and interpreting correlations. I also learned how presentation choices can influence how analytical results are communicated to different audiences.
+
+
 
 ## Full Report
 📘 The complete analysis, code, and detailed discussion can be found here:  
