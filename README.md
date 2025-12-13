@@ -42,6 +42,11 @@ Key fields: Name, Platform, Genre, Publisher, Year, NA/EU/JP/Other sales, Global
 ### Sales Over Time
 ![Sales Over Time](figs/regional_sales_over_time.png)
 
+
+## Full Report
+📘 The complete analysis, code, and detailed discussion can be found here:  
+👉 [Final Project Notebook](final_project_report.ipynb)
+
 ---
 
 ## Files in this Repo
